@@ -16,3 +16,4 @@ so allocate more than usual if you don't want any potential low frame rate or cr
 
 <img width="2560" height="1369" alt="2026-12-07_22 15 51" src="https://github.com/user-attachments/assets/f83845a1-6a8e-42e0-bf6b-3e2c4f984ae1" />
 <img width="2560" height="1369" alt="2026-12-07_22 15 36" src="https://github.com/user-attachments/assets/bf8d6428-6f8d-447e-8713-0234123019d8" />
+screenshots taken in multiplayer.
