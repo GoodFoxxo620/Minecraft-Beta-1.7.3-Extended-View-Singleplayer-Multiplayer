@@ -1,5 +1,5 @@
 # Minecraft-Beta-1.7.3-Extended-View-Singleplayer-Multiplayer
-Extend your view to 24 chunks in New Frontier Craft for Minecraft Beta 1.7.3. Works in singleplayer and multiplayer, where a client-side cache keeps previously loaded terrain visible. 
+Extend your view to 24 chunks(normally 16 on Far) in New Frontier Craft for Minecraft Beta 1.7.3. Works in singleplayer and multiplayer, where a client-side cache keeps previously loaded terrain visible. 
 
 Install in MultiMC
 Open Edit Instance → Version → Add to Minecraft.jar and select Extended ViewSingleplayerMultiplayer.jar. The mod runs on your client, so the server doesn’t need to install anything.
