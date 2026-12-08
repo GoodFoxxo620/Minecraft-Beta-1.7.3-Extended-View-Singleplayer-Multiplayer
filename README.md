@@ -10,6 +10,10 @@ to switch it on or off. A short popup tells you which mode you're in.
 In multiplayer, the mod keeps a copy of terrain the server already sent
 you, so it can stay visible after those chunks unload. Live terrain takes
 over when the chunks load again. The cache clears when you leave the world.
+It is not a magic mod, you will still very much have to walk over to the chunks
+that you want to render in Multiplayer, this mod is made so it doesn't
+bloat or stress any servers, anything rendered, is stored inside
+your RAM.
 
 warning, this can and *will* eat your RAM up,
 so allocate more than usual if you don't want any potential low frame rate or crashes.
